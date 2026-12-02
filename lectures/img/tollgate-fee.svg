@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="960" height="416" font-family="'Source Sans 3','Source Sans Pro',-apple-system,Helvetica,Arial,sans-serif">
+  <rect width="960" height="416" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#a8955a"/></marker>
+    <marker id="ae" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e8449"/></marker>
+  </defs>
+  <text x="30" y="34" font-size="13" fill="#7a7f85">the 402 that www.niccolosalvini.me sent a GPTBot this morning, decoded</text>
+  <rect x="30" y="92" width="180" height="76" rx="3" fill="#eaf4ee" stroke="#1e8449" stroke-width="1.5"/>
+  <text x="120" y="125" font-size="15" font-weight="700" fill="#1e8449" text-anchor="middle">agent’s wallet</text>
+  <text x="120" y="145" font-size="12" font-weight="400" fill="#363636" text-anchor="middle">GPTBot, say</text>
+  <line x1="212" y1="130" x2="356" y2="130" stroke="#1e8449" stroke-width="2.5" marker-end="url(#ae)"/>
+  <text x="284" y="112" font-size="12" font-weight="700" fill="#1e8449" text-anchor="middle">one signed payment</text>
+  <text x="284" y="152" font-size="12" font-weight="400" fill="#363636" text-anchor="middle">€0.002 in EURC</text>
+  <text x="284" y="168" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="middle">or $0.002182 in USDC</text>
+  <rect x="360" y="72" width="240" height="116" rx="3" fill="#eaf1f7" stroke="#2471a3" stroke-width="2"/>
+  <rect x="429.0" y="84" width="40" height="18" rx="2" fill="#ffffff" stroke="#363636" stroke-width="1"/>
+  <text x="449" y="97" font-size="11" font-weight="700" fill="#363636" text-anchor="middle" font-family="'JetBrains Mono',Menlo,monospace">x402</text>
+  <g transform="translate(477.0 66.0) scale(2.2500)"><path fill="#0052FF" d="M4.844 11.053c-.872 0-1.553.662-1.553 1.548s.664 1.542 1.553 1.542c.889 0 1.564-.667 1.564-1.547 0-.875-.664-1.543-1.564-1.543zm.006 2.452c-.497 0-.86-.386-.86-.904 0-.523.357-.909.854-.909.502 0 .866.392.866.91 0 .517-.364.903-.86.903zm1.749-1.778h.433v2.36h.693V11.11H6.599zm-5.052-.035c.364 0 .653.224.762.558h.734c-.133-.713-.722-1.197-1.49-1.197-.872 0-1.553.662-1.553 1.548 0 .887.664 1.543 1.553 1.543.75 0 1.351-.484 1.484-1.203h-.728a.78.78 0 01-.756.564c-.502 0-.855-.386-.855-.904 0-.523.347-.909.85-.909zm18.215.622l-.508-.075c-.242-.035-.415-.115-.415-.305 0-.207.225-.31.53-.31.336 0 .55.143.595.379h.67c-.075-.599-.537-.95-1.247-.95-.733 0-1.218.375-1.218.904 0 .506.317.8.958.892l.508.075c.249.034.387.132.387.316 0 .236-.242.334-.577.334-.41 0-.641-.167-.676-.42h-.681c.064.581.52.99 1.35.99.757 0 1.26-.346 1.26-.938 0-.53-.364-.806-.936-.892zM7.378 9.885a.429.429 0 00-.444.437c0 .254.19.438.444.438a.429.429 0 00.445-.438.429.429 0 00-.445-.437zm10.167 2.245c0-.645-.392-1.076-1.224-1.076-.785 0-1.224.397-1.31 1.007h.687c.035-.236.22-.432.612-.432.352 0 .525.155.525.345 0 .248-.317.311-.71.351-.531.058-1.19.242-1.19.933 0 .535.4.88 1.034.88.497 0 .809-.207.965-.535.023.293.242.483.548.483h.404v-.616h-.34v-1.34zm-.68.748c0 .397-.347.69-.769.69-.26 0-.48-.11-.48-.34 0-.293.353-.373.676-.408.312-.028.485-.097.572-.23zm-3.679-1.825c-.386 0-.71.162-.94.432V9.856h-.693v4.23h.68v-.391c.232.282.56.449.953.449.832 0 1.461-.656 1.461-1.543 0-.886-.64-1.548-1.46-1.548zm-.103 2.452c-.497 0-.86-.386-.86-.904 0-.517.369-.909.865-.909.503 0 .855.386.855.91 0 .517-.364.903-.86.903zm-3.187-2.452c-.45 0-.745.184-.919.443v-.385H8.29v2.975h.693v-1.617c0-.455.289-.777.716-.777.398 0 .647.282.647.69v1.704h.692v-1.755c0-.748-.386-1.278-1.142-1.278zM24 12.503c0-.851-.624-1.45-1.46-1.45-.89 0-1.542.668-1.542 1.548 0 .927.698 1.543 1.553 1.543.722 0 1.287-.426 1.432-1.03h-.722c-.104.264-.358.414-.699.414-.445 0-.78-.276-.854-.76H24v-.264zm-2.252-.23c.11-.414.422-.615.78-.615.392 0 .693.224.762.615Z"/></g>
+  <text x="480" y="132" font-size="16" font-weight="700" fill="#2471a3" text-anchor="middle">escrow</text>
+  <text x="480" y="152" font-size="12" font-weight="400" fill="#2471a3" text-anchor="middle">Coinbase Commerce Payments</text>
+  <text x="480" y="169" font-size="12" font-weight="400" fill="#2471a3" text-anchor="middle">x402 scheme auth-capture</text>
+  <line x1="602" y1="112" x2="746" y2="92" stroke="#1e8449" stroke-width="2.5" marker-end="url(#ae)"/>
+  <line x1="602" y1="150" x2="746" y2="172" stroke="#1e8449" stroke-width="1.5" marker-end="url(#ae)"/>
+  <text x="674" y="90" font-size="13" font-weight="700" fill="#1e8449" text-anchor="middle">90%</text>
+  <text x="674" y="186" font-size="13" font-weight="700" fill="#1e8449" text-anchor="middle">10%</text>
+  <rect x="750" y="60" width="180" height="60" rx="3" fill="#eaf4ee" stroke="#1e8449" stroke-width="1.5"/>
+  <text x="840" y="86" font-size="14" font-weight="700" fill="#1e8449" text-anchor="middle">owner’s wallet</text>
+  <text x="840" y="106" font-size="12" font-weight="400" fill="#363636" text-anchor="middle">€0.0018 a read</text>
+  <rect x="750" y="142" width="180" height="60" rx="3" fill="#ffffff" stroke="#c9c4b8" stroke-width="1"/>
+  <text x="840" y="168" font-size="14" font-weight="700" fill="#363636" text-anchor="middle">Tollgate</text>
+  <text x="840" y="188" font-size="12" font-weight="400" fill="#363636" text-anchor="middle">€0.0002 a read</text>
+  <text x="480" y="226" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="middle">the split is fixed in what the agent signs: nobody can change it afterwards, and the owner’s share never touches a Tollgate wallet</text>
+  <text x="30" y="268" font-size="11" font-weight="700" fill="#7a7f85" text-anchor="start" letter-spacing="1.1">FOUR WAYS WERE WEIGHED</text>
+  <rect x="30" y="280" width="216" height="84" rx="3" fill="#eaf4ee" stroke="#1e8449" stroke-width="1.5"/>
+  <text x="44" y="304" font-size="13" font-weight="700" fill="#1e8449" text-anchor="start">A · split inside the payment</text>
+  <text x="44" y="326" font-size="12" font-weight="400" fill="#363636" text-anchor="start">one transaction pays both:</text>
+  <text x="44" y="343" font-size="12" font-weight="400" fill="#363636" text-anchor="start">the one chosen</text>
+  <rect x="258" y="280" width="216" height="84" rx="3" fill="#ffffff" stroke="#c9c4b8" stroke-width="1"/>
+  <text x="272" y="304" font-size="13" font-weight="700" fill="#363636" text-anchor="start">B · two payments a sale</text>
+  <text x="272" y="326" font-size="12" font-weight="400" fill="#363636" text-anchor="start">not real x402; one half</text>
+  <text x="272" y="343" font-size="12" font-weight="400" fill="#363636" text-anchor="start">can fail</text>
+  <rect x="486" y="280" width="216" height="84" rx="3" fill="#ffffff" stroke="#c9c4b8" stroke-width="1"/>
+  <text x="500" y="304" font-size="13" font-weight="700" fill="#363636" text-anchor="start">C · a splitter contract</text>
+  <text x="500" y="326" font-size="12" font-weight="400" fill="#363636" text-anchor="start">one per owner; money waits</text>
+  <text x="500" y="343" font-size="12" font-weight="400" fill="#363636" text-anchor="start">until someone splits it</text>
+  <rect x="714" y="280" width="216" height="84" rx="3" fill="#ffffff" stroke="#c9c4b8" stroke-width="1"/>
+  <text x="728" y="304" font-size="13" font-weight="700" fill="#363636" text-anchor="start">D · collect the fee later</text>
+  <text x="728" y="326" font-size="12" font-weight="400" fill="#363636" text-anchor="start">nothing on chain</text>
+  <text x="728" y="343" font-size="12" font-weight="400" fill="#363636" text-anchor="start">enforces it</text>
+  <text x="30" y="400" font-size="13" font-weight="400" fill="#7a7f85" text-anchor="start">The price of A: one key pays the gas and signs every charge. Before mainnet it moves into a key vault.</text>
+</svg>

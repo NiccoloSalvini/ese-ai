@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="'Source Sans 3','Source Sans Pro',-apple-system,Helvetica,Arial,sans-serif">
+  <rect width="960" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#a8955a"/></marker>
+    <marker id="ae" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e8449"/></marker>
+  </defs>
+  <text x="30" y="34" font-size="13" fill="#7a7f85">the plan on the week 8 slides, checked this morning against the code and the live sites</text>
+  <rect x="30" y="52" width="420" height="300" rx="3" fill="#eaf4ee" stroke="#1e8449" stroke-width="1.5"/>
+  <text x="46" y="76" font-size="12" font-weight="700" fill="#1e8449" text-anchor="start" letter-spacing="1.1">DONE</text>
+  <text x="46" y="106" font-size="15" font-weight="700" fill="#1e8449" text-anchor="start">✓</text>
+  <text x="68" y="106" font-size="14" font-weight="700" fill="#363636" text-anchor="start">How much AI owes you</text>
+  <text x="68" y="124" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">live at agent-paywall.fly.dev/owes</text>
+  <text x="46" y="156" font-size="15" font-weight="700" fill="#1e8449" text-anchor="start">✓</text>
+  <text x="68" y="156" font-size="14" font-weight="700" fill="#363636" text-anchor="start">The owner panel, designed</text>
+  <text x="68" y="174" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">one look for the panel and the front door</text>
+  <text x="46" y="206" font-size="15" font-weight="700" fill="#1e8449" text-anchor="start">✓</text>
+  <text x="68" y="206" font-size="14" font-weight="700" fill="#363636" text-anchor="start">Our fee: 10%</text>
+  <text x="68" y="224" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">decided on 25 Nov, in the code on 26 Nov</text>
+  <text x="46" y="256" font-size="15" font-weight="700" fill="#1e8449" text-anchor="start">✓</text>
+  <text x="68" y="256" font-size="14" font-weight="700" fill="#363636" text-anchor="start">A real site charges AI crawlers</text>
+  <text x="68" y="274" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">niccolosalvini.me answers GPTBot with a 402: €0.002 a read</text>
+  <text x="46" y="306" font-size="15" font-weight="700" fill="#1e8449" text-anchor="start">✓</text>
+  <text x="68" y="306" font-size="14" font-weight="700" fill="#363636" text-anchor="start">The middleware on npm</text>
+  <text x="68" y="324" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">tollgate-middleware 0.2.1, MIT licence</text>
+  <rect x="470" y="52" width="220" height="300" rx="3" fill="#fcfbf8" stroke="#c9c4b8" stroke-width="1"/>
+  <text x="486" y="76" font-size="12" font-weight="700" fill="#a8955a" text-anchor="start" letter-spacing="1.1">READY, NO LIVE SITE YET</text>
+  <text x="486" y="106" font-size="15" font-weight="700" fill="#a8955a" text-anchor="start">◐</text>
+  <text x="508" y="106" font-size="14" font-weight="700" fill="#363636" text-anchor="start">WordPress plugin</text>
+  <text x="508" y="124" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">its settings page</text>
+  <text x="508" y="140" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">checks the code</text>
+  <text x="486" y="178" font-size="15" font-weight="700" fill="#a8955a" text-anchor="start">◐</text>
+  <text x="508" y="178" font-size="14" font-weight="700" fill="#363636" text-anchor="start">Cloudflare</text>
+  <text x="508" y="196" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">connected with one link;</text>
+  <text x="508" y="212" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">Worker tollgate-&lt;site&gt;</text>
+  <rect x="710" y="52" width="220" height="300" rx="3" fill="#ffffff" stroke="#c9c4b8" stroke-width="1"/>
+  <text x="726" y="76" font-size="12" font-weight="700" fill="#AF1F25" text-anchor="start" letter-spacing="1.1">NOT YET</text>
+  <text x="726" y="106" font-size="15" font-weight="700" fill="#AF1F25" text-anchor="start">○</text>
+  <text x="748" y="106" font-size="14" font-weight="700" fill="#363636" text-anchor="start">Listed on Bazaar</text>
+  <text x="748" y="124" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">agents cannot find us yet</text>
+  <text x="726" y="178" font-size="15" font-weight="700" fill="#AF1F25" text-anchor="start">○</text>
+  <text x="748" y="178" font-size="14" font-weight="700" fill="#363636" text-anchor="start">Mainnet</text>
+  <text x="748" y="196" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">no real money</text>
+  <text x="30" y="382" font-size="12" font-weight="400" fill="#7a7f85" text-anchor="start">Done without being planned: the name Tollgate · a weekly email · a test read through your own door · sites verified on their own</text>
+  <text x="30" y="414" font-size="15" fill="#363636">commits <tspan font-weight="700" fill="#363636">105</tspan> → <tspan font-weight="700" fill="#363636">258</tspan> in a week · <tspan font-weight="700" fill="#363636">40</tspan> pull requests merged · <tspan font-weight="700" fill="#363636">750</tspan> tests</text>
+</svg>
